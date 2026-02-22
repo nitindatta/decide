@@ -218,13 +218,14 @@ app.add_typer(agent_app, name="agent")
 def agent_default(
     ctx: typer.Context,
     goal: str | None = typer.Option(None, "--goal", "-g", help="Initial goal to seed the session"),
+    log: Path | None = typer.Option(None, "--log", "-l", help="Write session log to this file"),
 ) -> None:
     """Start an interactive DECIDE agent session."""
     if ctx.invoked_subcommand is not None:
         return
     try:
         from .agent.session import run_session
-        run_session(goal=goal)
+        run_session(goal=goal, log_path=log)
     except RuntimeError as e:
         console.print(f"[red]Error:[/red] {e}")
         raise typer.Exit(1)
