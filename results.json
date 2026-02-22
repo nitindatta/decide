@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "decision_name": "LV Neverfull MM",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "net_cost_aud",
+      "mean": 347.9212822272664,
+      "std": 215.05325817435988,
+      "min": -173.4326951480607,
+      "max": 919.7427531180961,
+      "quantiles": {
+        "P10": 59.73016650704691,
+        "P50": 346.92482853002616,
+        "P90": 636.3787331189145
+      }
+    },
+    {
+      "name": "resale_value",
+      "mean": 3150.964549853743,
+      "std": 241.34452200933927,
+      "min": 2490.0117272625075,
+      "max": 3918.2290575513252,
+      "quantiles": {
+        "P10": 2831.550045493494,
+        "P50": 3146.689980796614,
+        "P90": 3469.824385865629
+      }
+    },
+    {
+      "name": "happiness_value",
+      "mean": 6306.2477084099355,
+      "std": 714.3579571414332,
+      "min": 4561.238297928485,
+      "max": 8291.838004782083,
+      "quantiles": {
+        "P10": 5380.41722008063,
+        "P50": 6281.498138761233,
+        "P90": 7269.785348290302
+      }
+    },
+    {
+      "name": "total_value",
+      "mean": 5958.326426182668,
+      "std": 744.3976727889878,
+      "min": 3779.0619812718073,
+      "max": 8124.649368263606,
+      "quantiles": {
+        "P10": 4989.474650165411,
+        "P50": 5940.671877482296,
+        "P90": 6958.521741590064
+      }
+    },
+    {
+      "name": "roi_pct",
+      "mean": -9.943596661216175,
+      "std": 6.132920247886546,
+      "min": -24.923020455357513,
+      "max": 4.845941097433881,
+      "quantiles": {
+        "P10": -18.20540089201903,
+        "P50": -9.88475372205033,
+        "P90": -1.6931945827583796
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "resale_pct",
+      "outcome": "net_cost_aud",
+      "rho": -0.9981766711897668
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "net_cost_aud",
+      "rho": 0.05576372605763726
+    },
+    {
+      "assumption": "happiness_score",
+      "outcome": "net_cost_aud",
+      "rho": 0.005487956886879569
+    },
+    {
+      "assumption": "years_held",
+      "outcome": "net_cost_aud",
+      "rho": 0.0029903634419036346
+    },
+    {
+      "assumption": "resale_pct",
+      "outcome": "resale_value",
+      "rho": 0.8863600411516003
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "resale_value",
+      "rho": 0.4338653107266531
+    },
+    {
+      "assumption": "years_held",
+      "outcome": "resale_value",
+      "rho": 0.016290499074904992
+    },
+    {
+      "assumption": "happiness_score",
+      "outcome": "resale_value",
+      "rho": -0.006134168341341683
+    },
+    {
+      "assumption": "years_held",
+      "outcome": "happiness_value",
+      "rho": 0.8646379392303793
+    },
+    {
+      "assumption": "happiness_score",
+      "outcome": "happiness_value",
+      "rho": 0.4898027221700272
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "happiness_value",
+      "rho": 0.027273332768733328
+    },
+    {
+      "assumption": "resale_pct",
+      "outcome": "happiness_value",
+      "rho": -0.0056087128040871286
+    },
+    {
+      "assumption": "years_held",
+      "outcome": "total_value",
+      "rho": 0.8289611785296118
+    },
+    {
+      "assumption": "happiness_score",
+      "outcome": "total_value",
+      "rho": 0.47034626897946263
+    },
+    {
+      "assumption": "resale_pct",
+      "outcome": "total_value",
+      "rho": 0.2663001277790013
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "total_value",
+      "rho": 0.011144583651445836
+    },
+    {
+      "assumption": "resale_pct",
+      "outcome": "roi_pct",
+      "rho": 1.0
+    },
+    {
+      "assumption": "happiness_score",
+      "outcome": "roi_pct",
+      "rho": -0.005303692529036925
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "roi_pct",
+      "rho": -0.0034471859624718593
+    },
+    {
+      "assumption": "years_held",
+      "outcome": "roi_pct",
+      "rho": -0.0009866514338665142
+    }
+  ],
+  "constraints": [
+    {
+      "name": "positive_roi",
+      "severity": "warning",
+      "violation_rate": 0.9438
+    }
+  ]
+}

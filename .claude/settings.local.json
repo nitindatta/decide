@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.anthropic.com)",
+      "Bash(claude model sonnet-4-6)",
+      "Bash(npm update:*)",
+      "Bash(gh repo:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(uv:*)",
+      "Bash(python3:*)",
+      "Bash(curl -LsSf https://astral.sh/uv/install.sh | sh 2>&1)",
+      "Bash(curl:*)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\" && uv init decide --python 3.13 2>&1 || uv init decide --python 3.12 2>&1)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\" && uv run python examples/market_expansion.py 2>&1)",
+      "Bash(source:*)",
+      "Bash(ls:*)",
+      "Bash(/home/droid/work/dec/.venv/bin/python:*)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\" && uv run decide run examples/market_expansion.py --seed 42 2>&1)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\" && uv run decide lint examples/market_expansion.py 2>&1)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\" && uv run decide run examples/hire_vs_outsource.py --seed 42 2>&1)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\" && uv run decide diff examples/hire_vs_outsource.py examples/build_vs_buy.py --seed 42 2>&1)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "WebFetch(domain:docs.anthropic.com)",
+      "Bash(pip index:*)",
+      "Bash(~/.local/bin/uv add:*)",
+      "Bash(~/.local/bin/uv pip:*)",
+      "Bash(~/.local/bin/uv run:*)"
+    ]
+  }
+}

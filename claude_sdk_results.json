@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "decision_name": "Claude SDK Direct",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "weeks_to_prototype",
+      "mean": 2.168909423134643,
+      "std": 0.34780627646375445,
+      "min": 1.2091605126595086,
+      "max": 3.45422066446097,
+      "quantiles": {
+        "P10": 1.7280261330429592,
+        "P50": 2.1497939936630663,
+        "P90": 2.64202760614909
+      }
+    },
+    {
+      "name": "quality_score",
+      "mean": 89.35126515874049,
+      "std": 3.6934980355131892,
+      "min": 80.07031123707304,
+      "max": 97.88562704560748,
+      "quantiles": {
+        "P10": 84.255926304024,
+        "P50": 89.54025448211556,
+        "P90": 94.2448964486088
+      }
+    },
+    {
+      "name": "six_month_maintenance_hrs",
+      "mean": 185.97251273844233,
+      "std": 43.16703744442362,
+      "min": 91.71055700385875,
+      "max": 299.5832109764877,
+      "quantiles": {
+        "P10": 130.19436389688138,
+        "P50": 182.67075294069048,
+        "P90": 247.28780745475524
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "core_dev_weeks",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.7646291399182913
+    },
+    {
+      "assumption": "multimodal_penalty_weeks",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.42863098417430984
+    },
+    {
+      "assumption": "ramp_up_weeks",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.42778821728988214
+    },
+    {
+      "assumption": "quality_score",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.018205563158055632
+    },
+    {
+      "assumption": "monthly_maintenance_hrs",
+      "outcome": "weeks_to_prototype",
+      "rho": -0.0009023561130235611
+    },
+    {
+      "assumption": "quality_score",
+      "outcome": "quality_score",
+      "rho": 1.0
+    },
+    {
+      "assumption": "ramp_up_weeks",
+      "outcome": "quality_score",
+      "rho": 0.03469280177892802
+    },
+    {
+      "assumption": "monthly_maintenance_hrs",
+      "outcome": "quality_score",
+      "rho": -0.007425802670258027
+    },
+    {
+      "assumption": "multimodal_penalty_weeks",
+      "outcome": "quality_score",
+      "rho": 0.006908702385087024
+    },
+    {
+      "assumption": "core_dev_weeks",
+      "outcome": "quality_score",
+      "rho": -0.0009866514338665142
+    },
+    {
+      "assumption": "monthly_maintenance_hrs",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": 1.0
+    },
+    {
+      "assumption": "quality_score",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.007425802670258027
+    },
+    {
+      "assumption": "ramp_up_weeks",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.004161451253614513
+    },
+    {
+      "assumption": "core_dev_weeks",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.0009327241053272411
+    },
+    {
+      "assumption": "multimodal_penalty_weeks",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.0008050917320509174
+    }
+  ],
+  "constraints": [
+    {
+      "name": "hits_2wk_deadline",
+      "severity": "critical",
+      "violation_rate": 0.6604
+    }
+  ]
+}

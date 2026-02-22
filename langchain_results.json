@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "decision_name": "LangChain Harness",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "weeks_to_prototype",
+      "mean": 4.087455727712606,
+      "std": 0.8237986896614072,
+      "min": 1.9428884800523252,
+      "max": 6.771594913086536,
+      "quantiles": {
+        "P10": 3.05404274403082,
+        "P50": 4.026354197124668,
+        "P90": 5.230002985800144
+      }
+    },
+    {
+      "name": "quality_score",
+      "mean": 73.36128463207304,
+      "std": 5.530356479027226,
+      "min": 60.098184299226226,
+      "max": 86.81469463491781,
+      "quantiles": {
+        "P10": 65.94307765179815,
+        "P50": 73.33012644497984,
+        "P90": 80.91603689694078
+      }
+    },
+    {
+      "name": "six_month_maintenance_hrs",
+      "mean": 429.91853407974764,
+      "std": 106.5626445438261,
+      "min": 213.69667542495046,
+      "max": 718.9273550353088,
+      "quantiles": {
+        "P10": 296.8638209097563,
+        "P50": 418.0423692336675,
+        "P90": 584.340314351332
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "multimodal_penalty_weeks",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.8838347866983479
+    },
+    {
+      "assumption": "ramp_up_weeks",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.3577996767859968
+    },
+    {
+      "assumption": "core_dev_weeks",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.24410295493702955
+    },
+    {
+      "assumption": "quality_score",
+      "outcome": "weeks_to_prototype",
+      "rho": 0.018979022385790224
+    },
+    {
+      "assumption": "monthly_maintenance_hrs",
+      "outcome": "weeks_to_prototype",
+      "rho": -0.0017914608659146086
+    },
+    {
+      "assumption": "quality_score",
+      "outcome": "quality_score",
+      "rho": 1.0
+    },
+    {
+      "assumption": "ramp_up_weeks",
+      "outcome": "quality_score",
+      "rho": 0.03469280177892802
+    },
+    {
+      "assumption": "monthly_maintenance_hrs",
+      "outcome": "quality_score",
+      "rho": -0.007425802670258027
+    },
+    {
+      "assumption": "multimodal_penalty_weeks",
+      "outcome": "quality_score",
+      "rho": 0.006908702385087024
+    },
+    {
+      "assumption": "core_dev_weeks",
+      "outcome": "quality_score",
+      "rho": -0.0009866514338665142
+    },
+    {
+      "assumption": "monthly_maintenance_hrs",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": 1.0
+    },
+    {
+      "assumption": "quality_score",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.007425802670258027
+    },
+    {
+      "assumption": "ramp_up_weeks",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.004161451253614513
+    },
+    {
+      "assumption": "core_dev_weeks",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.0009327241053272411
+    },
+    {
+      "assumption": "multimodal_penalty_weeks",
+      "outcome": "six_month_maintenance_hrs",
+      "rho": -0.0008050917320509174
+    }
+  ],
+  "constraints": [
+    {
+      "name": "hits_2wk_deadline",
+      "severity": "critical",
+      "violation_rate": 0.9998
+    }
+  ]
+}
