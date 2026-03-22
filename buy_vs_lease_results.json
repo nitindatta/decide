@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "decision_name": "Buy vs Lease Car - 3 Year Horizon",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "net_cost_buy",
+      "mean": 8415.101132508382,
+      "std": 1280.5781417080761,
+      "min": 3595.569626872331,
+      "max": 12977.333203532944,
+      "quantiles": {
+        "P10": 6780.291896770499,
+        "P50": 8390.01515397651,
+        "P90": 10084.09812893611
+      }
+    },
+    {
+      "name": "net_cost_lease",
+      "mean": 27931.779796104653,
+      "std": 2348.2861690945174,
+      "min": 20184.615212587432,
+      "max": 35995.81728743573,
+      "quantiles": {
+        "P10": 24922.710446729452,
+        "P50": 27878.992276117795,
+        "P90": 31012.110713324633
+      }
+    },
+    {
+      "name": "cost_difference",
+      "mean": -19516.678663596267,
+      "std": 2474.853076259701,
+      "min": -28646.65471481475,
+      "max": -10916.785932391213,
+      "quantiles": {
+        "P10": -22702.9823995707,
+        "P50": -19486.639050890793,
+        "P90": -16336.086572509455
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "depreciation_yr23_pct",
+      "outcome": "net_cost_buy",
+      "rho": 0.6202741482707415
+    },
+    {
+      "assumption": "depreciation_yr1_pct",
+      "outcome": "net_cost_buy",
+      "rho": 0.49418681088986804
+    },
+    {
+      "assumption": "down_payment_buy",
+      "outcome": "net_cost_buy",
+      "rho": 0.30836994703169945
+    },
+    {
+      "assumption": "loan_apr",
+      "outcome": "net_cost_buy",
+      "rho": 0.29975893132558934
+    },
+    {
+      "assumption": "vehicle_price",
+      "outcome": "net_cost_buy",
+      "rho": 0.2653808301978083
+    },
+    {
+      "assumption": "sales_tax_rate",
+      "outcome": "net_cost_buy",
+      "rho": 0.2541715246177152
+    },
+    {
+      "assumption": "opportunity_rate",
+      "outcome": "net_cost_buy",
+      "rho": 0.0983873897758739
+    },
+    {
+      "assumption": "lease_disposition_fee",
+      "outcome": "net_cost_buy",
+      "rho": 0.006301540227015402
+    },
+    {
+      "assumption": "residual_pct",
+      "outcome": "net_cost_buy",
+      "rho": 0.005165109135651091
+    },
+    {
+      "assumption": "annual_miles",
+      "outcome": "net_cost_buy",
+      "rho": -0.000907896501078965
+    },
+    {
+      "assumption": "money_factor",
+      "outcome": "net_cost_buy",
+      "rho": -0.0008743829487438295
+    },
+    {
+      "assumption": "lease_acq_fee",
+      "outcome": "net_cost_buy",
+      "rho": -0.00043583682435836824
+    },
+    {
+      "assumption": "vehicle_price",
+      "outcome": "net_cost_lease",
+      "rho": 0.5487040592310406
+    },
+    {
+      "assumption": "residual_pct",
+      "outcome": "net_cost_lease",
+      "rho": -0.5067247080752472
+    },
+    {
+      "assumption": "money_factor",
+      "outcome": "net_cost_lease",
+      "rho": 0.49316101414761015
+    },
+    {
+      "assumption": "annual_miles",
+      "outcome": "net_cost_lease",
+      "rho": 0.37517777981577777
+    },
+    {
+      "assumption": "sales_tax_rate",
+      "outcome": "net_cost_lease",
+      "rho": 0.06846503475665035
+    },
+    {
+      "assumption": "loan_apr",
+      "outcome": "net_cost_lease",
+      "rho": 0.02728439213684392
+    },
+    {
+      "assumption": "lease_acq_fee",
+      "outcome": "net_cost_lease",
+      "rho": 0.025416055586160554
+    },
+    {
+      "assumption": "down_payment_buy",
+      "outcome": "net_cost_lease",
+      "rho": 0.017658577412585773
+    },
+    {
+      "assumption": "depreciation_yr23_pct",
+      "outcome": "net_cost_lease",
+      "rho": -0.006448665928486659
+    },
+    {
+      "assumption": "opportunity_rate",
+      "outcome": "net_cost_lease",
+      "rho": -0.005471186238711862
+    },
+    {
+      "assumption": "depreciation_yr1_pct",
+      "outcome": "net_cost_lease",
+      "rho": -0.003982396983823969
+    },
+    {
+      "assumption": "lease_disposition_fee",
+      "outcome": "net_cost_lease",
+      "rho": 0.0025898059458980592
+    },
+    {
+      "assumption": "residual_pct",
+      "outcome": "cost_difference",
+      "rho": 0.48550310478703107
+    },
+    {
+      "assumption": "money_factor",
+      "outcome": "cost_difference",
+      "rho": -0.4677571767575717
+    },
+    {
+      "assumption": "vehicle_price",
+      "outcome": "cost_difference",
+      "rho": -0.3769474224854742
+    },
+    {
+      "assumption": "annual_miles",
+      "outcome": "cost_difference",
+      "rho": -0.3603783169717832
+    },
+    {
+      "assumption": "depreciation_yr23_pct",
+      "outcome": "cost_difference",
+      "rho": 0.32203139316431395
+    },
+    {
+      "assumption": "depreciation_yr1_pct",
+      "outcome": "cost_difference",
+      "rho": 0.2564280659842807
+    },
+    {
+      "assumption": "down_payment_buy",
+      "outcome": "cost_difference",
+      "rho": 0.14440350698803506
+    },
+    {
+      "assumption": "loan_apr",
+      "outcome": "cost_difference",
+      "rho": 0.13279367586793675
+    },
+    {
+      "assumption": "sales_tax_rate",
+      "outcome": "cost_difference",
+      "rho": 0.06711186358711864
+    },
+    {
+      "assumption": "opportunity_rate",
+      "outcome": "cost_difference",
+      "rho": 0.05426822377468223
+    },
+    {
+      "assumption": "lease_acq_fee",
+      "outcome": "cost_difference",
+      "rho": -0.023999594735995944
+    },
+    {
+      "assumption": "lease_disposition_fee",
+      "outcome": "cost_difference",
+      "rho": 0.0015189345751893458
+    }
+  ],
+  "constraints": [
+    {
+      "name": "buy_cost_reasonable",
+      "severity": "warning",
+      "violation_rate": 0.0
+    },
+    {
+      "name": "lease_cost_reasonable",
+      "severity": "warning",
+      "violation_rate": 0.0
+    },
+    {
+      "name": "positive_equity_at_sale",
+      "severity": "warning",
+      "violation_rate": 0.0
+    }
+  ]
+}

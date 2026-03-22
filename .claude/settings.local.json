@@ -24,7 +24,16 @@
       "Bash(pip index:*)",
       "Bash(~/.local/bin/uv add:*)",
       "Bash(~/.local/bin/uv pip:*)",
-      "Bash(~/.local/bin/uv run:*)"
+      "Bash(~/.local/bin/uv run:*)",
+      "Bash(sort:*)",
+      "WebSearch",
+      "Bash(head:*)",
+      "Bash(find:*)",
+      "Bash(ip route:*)",
+      "Bash(arp -a 2>/dev/null || ip neigh show 2>/dev/null)",
+      "Bash(powershell.exe:*)",
+      "Bash(/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe:*)",
+      "WebFetch(domain:maclookup.app)"
     ]
   }
 }

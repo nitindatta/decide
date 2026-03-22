@@ -1,0 +1,875 @@
+{
+  "meta": {
+    "decision_name": "Claude Code SDK vs LangChain harness selection",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "net_langchain_value",
+      "mean": -74.22315035262784,
+      "std": 35.6044169243853,
+      "min": -199.1713343162504,
+      "max": -7.234054466730949,
+      "quantiles": {
+        "P10": -122.60715018225669,
+        "P50": -71.12395668815687,
+        "P90": -29.299787692173805
+      }
+    },
+    {
+      "name": "prototype_hours_saved",
+      "mean": 2.50216042442339,
+      "std": 2.0270657447096214,
+      "min": -1.9621970583190738,
+      "max": 7.953566484646801,
+      "quantiles": {
+        "P10": -0.25149729144354116,
+        "P50": 2.4213265980736134,
+        "P90": 5.3463814462060695
+      }
+    },
+    {
+      "name": "debugging_hours_lost",
+      "mean": 27.351391977940178,
+      "std": 23.869016691155085,
+      "min": 0.04788864874819398,
+      "max": 99.04932325974077,
+      "quantiles": {
+        "P10": 3.428118237174347,
+        "P50": 21.330019142104018,
+        "P90": 65.9287331862789
+      }
+    },
+    {
+      "name": "churn_hours_lost",
+      "mean": 15.619180808906961,
+      "std": 5.263819631850144,
+      "min": 5.129203149166509,
+      "max": 29.848997724805095,
+      "quantiles": {
+        "P10": 9.184824410644094,
+        "P50": 14.978579684317184,
+        "P90": 23.344286015556843
+      }
+    },
+    {
+      "name": "flexibility_cost",
+      "mean": 33.75473799020409,
+      "std": 24.239783164700295,
+      "min": 3.233310386764765,
+      "max": 102.76027491415222,
+      "quantiles": {
+        "P10": 6.248567815863212,
+        "P50": 31.516243887960037,
+        "P90": 69.18111677023107
+      }
+    },
+    {
+      "name": "latency_delta_ms",
+      "mean": 33.30396107650165,
+      "std": 14.763034731516289,
+      "min": -2.3058615693789974,
+      "max": 75.17915584623002,
+      "quantiles": {
+        "P10": 14.58036559763577,
+        "P50": 31.892577108938486,
+        "P90": 53.959003839963835
+      }
+    },
+    {
+      "name": "latency_langchain_ms",
+      "mean": 41.62228856170127,
+      "std": 14.54273755400558,
+      "min": 10.68112403463421,
+      "max": 79.6180381447888,
+      "quantiles": {
+        "P10": 23.131561638224344,
+        "P50": 40.21816296637614,
+        "P90": 62.31288974084894
+      }
+    },
+    {
+      "name": "latency_sdk_ms",
+      "mean": 8.318327485199617,
+      "std": 2.6502284386814665,
+      "min": 2.1737901023638955,
+      "max": 14.893110718613734,
+      "quantiles": {
+        "P10": 4.792730157788127,
+        "P50": 8.236772916133589,
+        "P90": 11.983768966458769
+      }
+    },
+    {
+      "name": "net_value_low_complexity",
+      "mean": -16.488240366952144,
+      "std": 27.488027348215628,
+      "min": -127.40111136467658,
+      "max": -0.0,
+      "quantiles": {
+        "P10": -62.16504031192876,
+        "P50": -0.0,
+        "P90": 0.0
+      }
+    },
+    {
+      "name": "net_value_med_complexity",
+      "mean": -28.336305750518886,
+      "std": 38.181529662095706,
+      "min": -152.6152254620411,
+      "max": -0.0,
+      "quantiles": {
+        "P10": -87.98455972224824,
+        "P50": -0.0,
+        "P90": 0.0
+      }
+    },
+    {
+      "name": "net_value_high_complexity",
+      "mean": -29.398604235156817,
+      "std": 51.22737035023219,
+      "min": -199.1713343162504,
+      "max": -0.0,
+      "quantiles": {
+        "P10": -118.26085480348249,
+        "P50": -0.0,
+        "P90": 0.0
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "complexity_draw",
+      "outcome": "net_langchain_value",
+      "rho": -0.6163412883074129
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "net_langchain_value",
+      "rho": -0.29794662924346627
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "net_langchain_value",
+      "rho": -0.23096154362961543
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "net_langchain_value",
+      "rho": -0.15689473170894733
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "net_langchain_value",
+      "rho": -0.078860600276606
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "net_langchain_value",
+      "rho": -0.06646556513265565
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "net_langchain_value",
+      "rho": -0.03599094424790945
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "net_langchain_value",
+      "rho": 0.022065072700650726
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "net_langchain_value",
+      "rho": -0.015153720367537203
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "net_langchain_value",
+      "rho": 0.014479742748797429
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "net_langchain_value",
+      "rho": -0.010927667293276672
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "net_langchain_value",
+      "rho": -0.008385907439859074
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "net_langchain_value",
+      "rho": 0.0035998517639985175
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "prototype_hours_saved",
+      "rho": -0.8511414410674144
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "prototype_hours_saved",
+      "rho": 0.1621471663214717
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "prototype_hours_saved",
+      "rho": 0.13972856402928563
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "prototype_hours_saved",
+      "rho": 0.07404106313641062
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "prototype_hours_saved",
+      "rho": -0.018196088749960884
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "prototype_hours_saved",
+      "rho": 0.016689135478891354
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "prototype_hours_saved",
+      "rho": -0.015555158555551587
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "prototype_hours_saved",
+      "rho": -0.009148349239483492
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "prototype_hours_saved",
+      "rho": -0.0081744300697443
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "prototype_hours_saved",
+      "rho": -0.003979187799791878
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "prototype_hours_saved",
+      "rho": 0.0030199584181995844
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "prototype_hours_saved",
+      "rho": -0.0019582448355824483
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "prototype_hours_saved",
+      "rho": 0.0018702647827026479
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.8795295688912957
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.1535465217834652
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.11127747852877479
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.08413679737336797
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.020717116563171163
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "debugging_hours_lost",
+      "rho": -0.015661736352617365
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.01268232825082328
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.010379616583796165
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "debugging_hours_lost",
+      "rho": -0.005307814673078146
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.004304853115048531
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "debugging_hours_lost",
+      "rho": -0.0038643753506437534
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.003642538488425385
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "debugging_hours_lost",
+      "rho": 0.00006406852864068529
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "churn_hours_lost",
+      "rho": 1.0
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "churn_hours_lost",
+      "rho": 0.017638249796382496
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "churn_hours_lost",
+      "rho": 0.017225226700252266
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "churn_hours_lost",
+      "rho": 0.01680678913206789
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "churn_hours_lost",
+      "rho": -0.012076057668760576
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "churn_hours_lost",
+      "rho": 0.011347843745478437
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "churn_hours_lost",
+      "rho": -0.010841727132417272
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "churn_hours_lost",
+      "rho": -0.010185776369857765
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "churn_hours_lost",
+      "rho": 0.008554176637541766
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "churn_hours_lost",
+      "rho": -0.00570605190906052
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "churn_hours_lost",
+      "rho": 0.005256368224563683
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "churn_hours_lost",
+      "rho": -0.004760319395603194
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "churn_hours_lost",
+      "rho": -0.002713046115130461
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "flexibility_cost",
+      "rho": 0.3960673489806735
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "flexibility_cost",
+      "rho": 0.39132157544521573
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "flexibility_cost",
+      "rho": 0.031196884319968844
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "flexibility_cost",
+      "rho": 0.01974532386545324
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "flexibility_cost",
+      "rho": -0.011091001322910014
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "flexibility_cost",
+      "rho": 0.009359346657593467
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "flexibility_cost",
+      "rho": 0.008983191653831915
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "flexibility_cost",
+      "rho": -0.008853600616536006
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "flexibility_cost",
+      "rho": -0.007671211780712117
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "flexibility_cost",
+      "rho": -0.004911280525112806
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "flexibility_cost",
+      "rho": -0.00353831801938318
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "flexibility_cost",
+      "rho": 0.0023124227271242273
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "flexibility_cost",
+      "rho": 0.0022264918182649178
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "latency_delta_ms",
+      "rho": 0.9832384359523844
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "latency_delta_ms",
+      "rho": -0.1629877802138778
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "latency_delta_ms",
+      "rho": 0.0282171397381714
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "latency_delta_ms",
+      "rho": 0.021979870359798703
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "latency_delta_ms",
+      "rho": -0.013468436354684366
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "latency_delta_ms",
+      "rho": 0.00970124888501249
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "latency_delta_ms",
+      "rho": -0.008501436637014366
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "latency_delta_ms",
+      "rho": -0.00827140786671408
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "latency_delta_ms",
+      "rho": 0.005397318521973185
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "latency_delta_ms",
+      "rho": -0.004834332192343321
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "latency_delta_ms",
+      "rho": -0.0036276930962769304
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "latency_delta_ms",
+      "rho": -0.002252477278524773
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "latency_delta_ms",
+      "rho": -0.00011775810117758102
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "latency_langchain_ms",
+      "rho": 1.0
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "latency_langchain_ms",
+      "rho": 0.029325666353256664
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "latency_langchain_ms",
+      "rho": 0.02237032797170328
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "latency_langchain_ms",
+      "rho": -0.012755345023553449
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "latency_langchain_ms",
+      "rho": 0.009818824250188244
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "latency_langchain_ms",
+      "rho": 0.007135591907355919
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "latency_langchain_ms",
+      "rho": -0.006917435133174351
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "latency_langchain_ms",
+      "rho": -0.006515570765155708
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "latency_langchain_ms",
+      "rho": -0.005742780453427804
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "latency_langchain_ms",
+      "rho": 0.005256368224563683
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "latency_langchain_ms",
+      "rho": 0.0019903675399036754
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "latency_langchain_ms",
+      "rho": -0.001200818208008182
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "latency_langchain_ms",
+      "rho": 0.0010008666820086668
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "latency_sdk_ms",
+      "rho": 1.0
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.01606963604869636
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.015944203203442035
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.007252154484521545
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.007135591907355919
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.0036402060604020605
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "latency_sdk_ms",
+      "rho": -0.003379666569796666
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "latency_sdk_ms",
+      "rho": -0.002713046115130461
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "latency_sdk_ms",
+      "rho": -0.0024186215641862157
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.0020185941561859416
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.0012821207048212071
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.0007119423551194236
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "latency_sdk_ms",
+      "rho": 0.00012652120926521208
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "net_value_low_complexity",
+      "rho": 0.7949548594244001
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "net_value_low_complexity",
+      "rho": -0.05762130424442646
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "net_value_low_complexity",
+      "rho": -0.05509121322827417
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "net_value_low_complexity",
+      "rho": 0.02531480031928939
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "net_value_low_complexity",
+      "rho": -0.018763802352148768
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "net_value_low_complexity",
+      "rho": 0.012310984245667119
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "net_value_low_complexity",
+      "rho": 0.00807436426994422
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "net_value_low_complexity",
+      "rho": -0.007399031069640176
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "net_value_low_complexity",
+      "rho": 0.007068232597172193
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "net_value_low_complexity",
+      "rho": -0.006795038824034033
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "net_value_low_complexity",
+      "rho": 0.005446728455817919
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "net_value_low_complexity",
+      "rho": 0.0026004002566253057
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "net_value_low_complexity",
+      "rho": -0.0020343136107194015
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.09763884514158049
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.06671507175541909
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.048633697070030096
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.03971739624465679
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.03640827015154666
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.021256350387898987
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.009097282315735106
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "net_value_med_complexity",
+      "rho": 0.009075441920270476
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "net_value_med_complexity",
+      "rho": 0.006935468493445055
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.006197027915590199
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "net_value_med_complexity",
+      "rho": 0.004458036950954799
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "net_value_med_complexity",
+      "rho": 0.0020780213995264508
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "net_value_med_complexity",
+      "rho": -0.0010092637443550143
+    },
+    {
+      "assumption": "complexity_draw",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.7517413098564827
+    },
+    {
+      "assumption": "debug_lost_high",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.06190260180549039
+    },
+    {
+      "assumption": "project_type_draw",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.0320334419213734
+    },
+    {
+      "assumption": "churn_hours",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.03039151030871051
+    },
+    {
+      "assumption": "proto_saved_med",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.020786007903140884
+    },
+    {
+      "assumption": "rewrite_hours",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.016335347037864507
+    },
+    {
+      "assumption": "latency_sdk",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.014917531579117604
+    },
+    {
+      "assumption": "proto_saved_high",
+      "outcome": "net_value_high_complexity",
+      "rho": 0.008299285925639319
+    },
+    {
+      "assumption": "experience_draw",
+      "outcome": "net_value_high_complexity",
+      "rho": -0.007756209778247708
+    },
+    {
+      "assumption": "debug_lost_low",
+      "outcome": "net_value_high_complexity",
+      "rho": 0.007307699193933138
+    },
+    {
+      "assumption": "latency_langchain",
+      "outcome": "net_value_high_complexity",
+      "rho": 0.005061176695104068
+    },
+    {
+      "assumption": "proto_saved_low",
+      "outcome": "net_value_high_complexity",
+      "rho": 0.003083909551341612
+    },
+    {
+      "assumption": "debug_lost_med",
+      "outcome": "net_value_high_complexity",
+      "rho": 0.002689136238053254
+    }
+  ],
+  "constraints": [
+    {
+      "name": "langchain_net_positive",
+      "severity": "warning",
+      "violation_rate": 1.0
+    },
+    {
+      "name": "latency_overhead_acceptable",
+      "severity": "warning",
+      "violation_rate": 0.14980000000000004
+    },
+    {
+      "name": "rewrite_risk_manageable",
+      "severity": "critical",
+      "violation_rate": 0.1594
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "decision_name": "Quit Salaried Job to Freelance Full-Time",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "net_steady_state_avg",
+      "mean": 128263.62735160305,
+      "std": 39163.31376407014,
+      "min": 36289.83375176292,
+      "max": 298740.4333647396,
+      "quantiles": {
+        "P10": 80125.42164763146,
+        "P50": 124728.57438521204,
+        "P90": 181414.82333613955
+      }
+    },
+    {
+      "name": "ramp_deficit",
+      "mean": 14916.398912696368,
+      "std": 17311.65061739666,
+      "min": -54067.20135122135,
+      "max": 83001.65843136243,
+      "quantiles": {
+        "P10": -6543.578584097527,
+        "P50": 14045.37291615907,
+        "P90": 36998.65523095222
+      }
+    },
+    {
+      "name": "net_3yr_cumulative_diff",
+      "mean": -110746.6519073724,
+      "std": 88108.4442833692,
+      "min": -313677.47125778673,
+      "max": 271846.40084713954,
+      "quantiles": {
+        "P10": -217379.2189675371,
+        "P50": -120021.65001418334,
+        "P90": 8849.277342207606
+      }
+    },
+    {
+      "name": "breakeven_utilization",
+      "mean": 0.6743030376610372,
+      "std": 0.1360960033189429,
+      "min": 0.4348622644113178,
+      "max": 1.151152232125772,
+      "quantiles": {
+        "P10": 0.511458984179597,
+        "P50": 0.6562638489448229,
+        "P90": 0.8638851654342014
+      }
+    },
+    {
+      "name": "gross_revenue_yr1",
+      "mean": 128028.4804205934,
+      "std": 33438.9217024952,
+      "min": 49502.48860642015,
+      "max": 257348.79186350075,
+      "quantiles": {
+        "P10": 86958.41506846494,
+        "P50": 125232.14850070953,
+        "P90": 173182.70510124334
+      }
+    },
+    {
+      "name": "net_freelance_yr2",
+      "mean": 121754.33803892409,
+      "std": 36892.94009926248,
+      "min": 34628.26104568296,
+      "max": 275230.0896606251,
+      "quantiles": {
+        "P10": 76452.34698723389,
+        "P50": 118516.81850482702,
+        "P90": 171565.48736636035
+      }
+    },
+    {
+      "name": "net_freelance_yr3",
+      "mean": 134772.91666428198,
+      "std": 41635.569689022486,
+      "min": 37386.833738742156,
+      "max": 322250.7770688541,
+      "quantiles": {
+        "P10": 84008.84382835009,
+        "P50": 130583.9761823525,
+        "P90": 191139.04215791586
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "hourly_rate",
+      "outcome": "net_steady_state_avg",
+      "rho": 0.7122061339860614
+    },
+    {
+      "assumption": "utilization_rate",
+      "outcome": "net_steady_state_avg",
+      "rho": 0.6344472400284724
+    },
+    {
+      "assumption": "annual_rate_growth",
+      "outcome": "net_steady_state_avg",
+      "rho": 0.19948241619882415
+    },
+    {
+      "assumption": "ramp_monthly_income",
+      "outcome": "net_steady_state_avg",
+      "rho": 0.02102397483023975
+    },
+    {
+      "assumption": "monthly_burn_rate",
+      "outcome": "net_steady_state_avg",
+      "rho": 0.003182902591829026
+    },
+    {
+      "assumption": "ramp_months",
+      "outcome": "net_steady_state_avg",
+      "rho": -0.0011975584439755844
+    },
+    {
+      "assumption": "ramp_monthly_income",
+      "outcome": "ramp_deficit",
+      "rho": -0.8040852819008527
+    },
+    {
+      "assumption": "monthly_burn_rate",
+      "outcome": "ramp_deficit",
+      "rho": 0.4615893587598936
+    },
+    {
+      "assumption": "ramp_months",
+      "outcome": "ramp_deficit",
+      "rho": 0.25533199908931997
+    },
+    {
+      "assumption": "utilization_rate",
+      "outcome": "ramp_deficit",
+      "rho": -0.03784777261847773
+    },
+    {
+      "assumption": "annual_rate_growth",
+      "outcome": "ramp_deficit",
+      "rho": 0.01721939812019398
+    },
+    {
+      "assumption": "hourly_rate",
+      "outcome": "ramp_deficit",
+      "rho": -0.0009457445254574453
+    },
+    {
+      "assumption": "hourly_rate",
+      "outcome": "net_3yr_cumulative_diff",
+      "rho": 0.6824916152969162
+    },
+    {
+      "assumption": "utilization_rate",
+      "outcome": "net_3yr_cumulative_diff",
+      "rho": 0.615210203288102
+    },
+    {
+      "assumption": "ramp_months",
+      "outcome": "net_3yr_cumulative_diff",
+      "rho": -0.207417498334175
+    },
+    {
+      "assumption": "ramp_monthly_income",
+      "outcome": "net_3yr_cumulative_diff",
+      "rho": 0.17541156086611562
+    },
+    {
+      "assumption": "annual_rate_growth",
+      "outcome": "net_3yr_cumulative_diff",
+      "rho": 0.17500448587004486
+    },
+    {
+      "assumption": "monthly_burn_rate",
+      "outcome": "net_3yr_cumulative_diff",
+      "rho": 0.0019187392271873924
+    },
+    {
+      "assumption": "hourly_rate",
+      "outcome": "breakeven_utilization",
+      "rho": -1.0
+    },
+    {
+      "assumption": "ramp_months",
+      "outcome": "breakeven_utilization",
+      "rho": 0.005303692529036925
+    },
+    {
+      "assumption": "utilization_rate",
+      "outcome": "breakeven_utilization",
+      "rho": 0.0034471859624718593
+    },
+    {
+      "assumption": "ramp_monthly_income",
+      "outcome": "breakeven_utilization",
+      "rho": 0.0009866514338665142
+    },
+    {
+      "assumption": "monthly_burn_rate",
+      "outcome": "breakeven_utilization",
+      "rho": 0.0009327241053272411
+    },
+    {
+      "assumption": "annual_rate_growth",
+      "outcome": "breakeven_utilization",
+      "rho": 0.00012730563727305638
+    },
+    {
+      "assumption": "hourly_rate",
+      "outcome": "gross_revenue_yr1",
+      "rho": 0.7285602601216025
+    },
+    {
+      "assumption": "utilization_rate",
+      "outcome": "gross_revenue_yr1",
+      "rho": 0.6504017635680176
+    },
+    {
+      "assumption": "ramp_monthly_income",
+      "outcome": "gross_revenue_yr1",
+      "rho": 0.023423512686235128
+    },
+    {
+      "assumption": "ramp_months",
+      "outcome": "gross_revenue_yr1",
+      "rho": -0.004757365319573653
+    },
+    {
+      "assumption": "annual_rate_growth",
+      "outcome": "gross_revenue_yr1",
+      "rho": -0.0017433317334333174
+    },
+    {
+      "assumption": "monthly_burn_rate",
+      "outcome": "gross_revenue_yr1",
+      "rho": -0.0007652913556529136
+    },
+    {
+      "assumption": "hourly_rate",
+      "outcome": "net_freelance_yr2",
+      "rho": 0.7214797423587974
+    },
+    {
+      "assumption": "utilization_rate",
+      "outcome": "net_freelance_yr2",
+      "rho": 0.64309099990691
+    },
+    {
+      "assumption": "annual_rate_growth",
+      "outcome": "net_freelance_yr2",
+      "rho": 0.1318727820107278
+    },
+    {
+      "assumption": "ramp_monthly_income",
+      "outcome": "net_freelance_yr2",
+      "rho": 0.021921955107219553
+    },
+    {
+      "assumption": "ramp_months",
+      "outcome": "net_freelance_yr2",
+      "rho": -0.0023362298993622986
+    },
+    {
+      "assumption": "monthly_burn_rate",
+      "outcome": "net_freelance_yr2",
+      "rho": 0.001858982490589825
+    },
+    {
+      "assumption": "hourly_rate",
+      "outcome": "net_freelance_yr3",
+      "rho": 0.700728701579287
+    },
+    {
+      "assumption": "utilization_rate",
+      "outcome": "net_freelance_yr3",
+      "rho": 0.6240843178808432
+    },
+    {
+      "assumption": "annual_rate_growth",
+      "outcome": "net_freelance_yr3",
+      "rho": 0.259093197250932
+    },
+    {
+      "assumption": "ramp_monthly_income",
+      "outcome": "net_freelance_yr3",
+      "rho": 0.020125999257259993
+    },
+    {
+      "assumption": "monthly_burn_rate",
+      "outcome": "net_freelance_yr3",
+      "rho": 0.004257641130576412
+    },
+    {
+      "assumption": "ramp_months",
+      "outcome": "net_freelance_yr3",
+      "rho": -0.00020155172601551727
+    }
+  ],
+  "constraints": [
+    {
+      "name": "steady_state_beats_comp",
+      "severity": "critical",
+      "violation_rate": 0.6253
+    },
+    {
+      "name": "ramp_deficit_under_50k",
+      "severity": "warning",
+      "violation_rate": 0.03049999999999997
+    },
+    {
+      "name": "positive_3yr_outcome",
+      "severity": "warning",
+      "violation_rate": 0.8847
+    },
+    {
+      "name": "breakeven_util_achievable",
+      "severity": "critical",
+      "violation_rate": 0.26080000000000003
+    }
+  ]
+}

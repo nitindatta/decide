@@ -1,0 +1,502 @@
+{
+  "meta": {
+    "decision_name": "Should I quit my job to freelance?",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "freelance_12mo_position",
+      "mean": 11159.503259094123,
+      "std": 20709.803939235015,
+      "min": -18000.0,
+      "max": 78082.8868006265,
+      "quantiles": {
+        "P10": -18000.0,
+        "P50": 13415.622635511754,
+        "P90": 37343.72606900442
+      }
+    },
+    {
+      "name": "delta_12mo_vs_employed",
+      "mean": -33243.616740905876,
+      "std": 20709.803939235015,
+      "min": -62403.12,
+      "max": 33679.766800626494,
+      "quantiles": {
+        "P10": -62403.12,
+        "P50": -30987.49736448825,
+        "P90": -7059.3939309955795
+      }
+    },
+    {
+      "name": "runway_baseline_months",
+      "mean": 7.5,
+      "std": 0.0,
+      "min": 7.5,
+      "max": 7.5,
+      "quantiles": {
+        "P10": 7.5,
+        "P50": 7.5,
+        "P90": 7.5
+      }
+    },
+    {
+      "name": "savings_after_ramp",
+      "mean": 18040.965526976215,
+      "std": 4313.208734472915,
+      "min": 6085.752354707343,
+      "max": 25841.401224699064,
+      "quantiles": {
+        "P10": 11731.154474790294,
+        "P50": 18670.577045552538,
+        "P90": 23149.071779486512
+      }
+    },
+    {
+      "name": "breakeven_month_estimate",
+      "mean": 152.18071978132994,
+      "std": 4207.618891283319,
+      "min": 3.236225426873777,
+      "max": 395453.87684284843,
+      "quantiles": {
+        "P10": 9.396208064488698,
+        "P50": 27.637470946387978,
+        "P90": 95.97087611560481
+      }
+    },
+    {
+      "name": "steady_net_mo",
+      "mean": 6466.15970523964,
+      "std": 1576.6335568856705,
+      "min": 2834.4611287009534,
+      "max": 10475.5509765498,
+      "quantiles": {
+        "P10": 4405.912563884813,
+        "P50": 6377.466600235847,
+        "P90": 8623.304940538805
+      }
+    },
+    {
+      "name": "ramp_full_replace_mo",
+      "mean": 10.02932606567287,
+      "std": 3.0875046174262986,
+      "min": 3.034426298939516,
+      "max": 17.91561846388005,
+      "quantiles": {
+        "P10": 6.0386370970609775,
+        "P50": 9.847284623524054,
+        "P90": 14.333986345251859
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "success_gate_u",
+      "outcome": "freelance_12mo_position",
+      "rho": -0.5651426030731005
+    },
+    {
+      "assumption": "steady_revenue_mo",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.3781383643396616
+    },
+    {
+      "assumption": "ramp_full_replace_mo",
+      "outcome": "freelance_12mo_position",
+      "rho": -0.3666227607170306
+    },
+    {
+      "assumption": "ramp_first_dollar_mo",
+      "outcome": "freelance_12mo_position",
+      "rho": -0.13745186693582567
+    },
+    {
+      "assumption": "revenue_cv",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.008912079741173293
+    },
+    {
+      "assumption": "current_salary_mo",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fixed_expenses_mo",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.0
+    },
+    {
+      "assumption": "savings",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.0
+    },
+    {
+      "assumption": "se_overhead_rate",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.0
+    },
+    {
+      "assumption": "employed_tax_rate",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.0
+    },
+    {
+      "assumption": "prob_success",
+      "outcome": "freelance_12mo_position",
+      "rho": 0.0
+    },
+    {
+      "assumption": "success_gate_u",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": -0.5651426030731005
+    },
+    {
+      "assumption": "steady_revenue_mo",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.3781383643396616
+    },
+    {
+      "assumption": "ramp_full_replace_mo",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": -0.3666227607170306
+    },
+    {
+      "assumption": "ramp_first_dollar_mo",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": -0.13745186693582567
+    },
+    {
+      "assumption": "revenue_cv",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.008912079741173293
+    },
+    {
+      "assumption": "current_salary_mo",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fixed_expenses_mo",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.0
+    },
+    {
+      "assumption": "savings",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.0
+    },
+    {
+      "assumption": "se_overhead_rate",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.0
+    },
+    {
+      "assumption": "employed_tax_rate",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.0
+    },
+    {
+      "assumption": "prob_success",
+      "outcome": "delta_12mo_vs_employed",
+      "rho": 0.0
+    },
+    {
+      "assumption": "current_salary_mo",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fixed_expenses_mo",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "savings",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "se_overhead_rate",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "employed_tax_rate",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "prob_success",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "ramp_first_dollar_mo",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "ramp_full_replace_mo",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "steady_revenue_mo",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "revenue_cv",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "success_gate_u",
+      "outcome": "runway_baseline_months",
+      "rho": 0.0
+    },
+    {
+      "assumption": "ramp_first_dollar_mo",
+      "outcome": "savings_after_ramp",
+      "rho": -1.0
+    },
+    {
+      "assumption": "revenue_cv",
+      "outcome": "savings_after_ramp",
+      "rho": -0.03469280177892802
+    },
+    {
+      "assumption": "steady_revenue_mo",
+      "outcome": "savings_after_ramp",
+      "rho": 0.005295135232951352
+    },
+    {
+      "assumption": "success_gate_u",
+      "outcome": "savings_after_ramp",
+      "rho": 0.004161451253614513
+    },
+    {
+      "assumption": "ramp_full_replace_mo",
+      "outcome": "savings_after_ramp",
+      "rho": 0.0034471859624718593
+    },
+    {
+      "assumption": "current_salary_mo",
+      "outcome": "savings_after_ramp",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fixed_expenses_mo",
+      "outcome": "savings_after_ramp",
+      "rho": 0.0
+    },
+    {
+      "assumption": "savings",
+      "outcome": "savings_after_ramp",
+      "rho": 0.0
+    },
+    {
+      "assumption": "se_overhead_rate",
+      "outcome": "savings_after_ramp",
+      "rho": 0.0
+    },
+    {
+      "assumption": "employed_tax_rate",
+      "outcome": "savings_after_ramp",
+      "rho": 0.0
+    },
+    {
+      "assumption": "prob_success",
+      "outcome": "savings_after_ramp",
+      "rho": 0.0
+    },
+    {
+      "assumption": "ramp_full_replace_mo",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.3491515219555152
+    },
+    {
+      "assumption": "steady_revenue_mo",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0894992915349929
+    },
+    {
+      "assumption": "revenue_cv",
+      "outcome": "breakeven_month_estimate",
+      "rho": -0.0050142131301421314
+    },
+    {
+      "assumption": "success_gate_u",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0035674440356744403
+    },
+    {
+      "assumption": "ramp_first_dollar_mo",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.00029213226292132264
+    },
+    {
+      "assumption": "current_salary_mo",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fixed_expenses_mo",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0
+    },
+    {
+      "assumption": "savings",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0
+    },
+    {
+      "assumption": "se_overhead_rate",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0
+    },
+    {
+      "assumption": "employed_tax_rate",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0
+    },
+    {
+      "assumption": "prob_success",
+      "outcome": "breakeven_month_estimate",
+      "rho": 0.0
+    },
+    {
+      "assumption": "steady_revenue_mo",
+      "outcome": "steady_net_mo",
+      "rho": 1.0
+    },
+    {
+      "assumption": "revenue_cv",
+      "outcome": "steady_net_mo",
+      "rho": 0.006908702385087024
+    },
+    {
+      "assumption": "ramp_full_replace_mo",
+      "outcome": "steady_net_mo",
+      "rho": -0.005303692529036925
+    },
+    {
+      "assumption": "ramp_first_dollar_mo",
+      "outcome": "steady_net_mo",
+      "rho": -0.005295135232951352
+    },
+    {
+      "assumption": "success_gate_u",
+      "outcome": "steady_net_mo",
+      "rho": -0.0008050917320509174
+    },
+    {
+      "assumption": "current_salary_mo",
+      "outcome": "steady_net_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fixed_expenses_mo",
+      "outcome": "steady_net_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "savings",
+      "outcome": "steady_net_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "se_overhead_rate",
+      "outcome": "steady_net_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "employed_tax_rate",
+      "outcome": "steady_net_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "prob_success",
+      "outcome": "steady_net_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "ramp_full_replace_mo",
+      "outcome": "ramp_full_replace_mo",
+      "rho": 1.0
+    },
+    {
+      "assumption": "steady_revenue_mo",
+      "outcome": "ramp_full_replace_mo",
+      "rho": -0.005303692529036925
+    },
+    {
+      "assumption": "ramp_first_dollar_mo",
+      "outcome": "ramp_full_replace_mo",
+      "rho": -0.0034471859624718593
+    },
+    {
+      "assumption": "revenue_cv",
+      "outcome": "ramp_full_replace_mo",
+      "rho": -0.0009866514338665142
+    },
+    {
+      "assumption": "success_gate_u",
+      "outcome": "ramp_full_replace_mo",
+      "rho": -0.0009327241053272411
+    },
+    {
+      "assumption": "current_salary_mo",
+      "outcome": "ramp_full_replace_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fixed_expenses_mo",
+      "outcome": "ramp_full_replace_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "savings",
+      "outcome": "ramp_full_replace_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "se_overhead_rate",
+      "outcome": "ramp_full_replace_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "employed_tax_rate",
+      "outcome": "ramp_full_replace_mo",
+      "rho": 0.0
+    },
+    {
+      "assumption": "prob_success",
+      "outcome": "ramp_full_replace_mo",
+      "rho": 0.0
+    }
+  ],
+  "constraints": [
+    {
+      "name": "savings_survive_ramp",
+      "severity": "critical",
+      "violation_rate": 0.0
+    },
+    {
+      "name": "freelance_beats_job",
+      "severity": "warning",
+      "violation_rate": 0.9533
+    },
+    {
+      "name": "steady_state_viable",
+      "severity": "critical",
+      "violation_rate": 0.05789999999999995
+    },
+    {
+      "name": "breakeven_within_2yr",
+      "severity": "warning",
+      "violation_rate": 0.5700000000000001
+    }
+  ]
+}

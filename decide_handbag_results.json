@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "decision_name": "Gucci vs Louis Vuitton Handbag Purchase",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "lv_net_cost_usd",
+      "mean": 574.3602470373366,
+      "std": 197.85675665615767,
+      "min": 148.35567407094356,
+      "max": 1280.89620498959,
+      "quantiles": {
+        "P10": 330.95834300272224,
+        "P50": 553.8819171262602,
+        "P90": 846.4261969815823
+      }
+    },
+    {
+      "name": "gucci_net_cost_usd",
+      "mean": 802.6474575118501,
+      "std": 233.1426468517352,
+      "min": 314.17215214602925,
+      "max": 1560.6379450329382,
+      "quantiles": {
+        "P10": 508.22890347025924,
+        "P50": 783.5070548528026,
+        "P90": 1124.004102808203
+      }
+    },
+    {
+      "name": "lv_satisfaction_score",
+      "mean": 65.90892750342444,
+      "std": 9.201051112808054,
+      "min": 2.3986127418223187,
+      "max": 90.2871593967016,
+      "quantiles": {
+        "P10": 54.47734951797966,
+        "P50": 66.23773920033703,
+        "P90": 77.45840282641362
+      }
+    },
+    {
+      "name": "gucci_satisfaction_score",
+      "mean": 35.31038556736144,
+      "std": 34.50550463623568,
+      "min": -290.5946992822774,
+      "max": 79.6451936201095,
+      "quantiles": {
+        "P10": -5.547618572176402,
+        "P50": 46.53197812119569,
+        "P90": 62.463175375316084
+      }
+    },
+    {
+      "name": "cost_advantage_lv",
+      "mean": 228.28721047451347,
+      "std": 133.31888392293163,
+      "min": -180.01678851203906,
+      "max": 814.2023574048685,
+      "quantiles": {
+        "P10": 68.53484779653148,
+        "P50": 213.20067696185947,
+        "P90": 409.56622860685
+      }
+    },
+    {
+      "name": "satisfaction_advantage_lv",
+      "mean": 30.598541936062997,
+      "std": 34.45108549728275,
+      "min": -43.18568552270232,
+      "max": 350.29988662857784,
+      "quantiles": {
+        "P10": 4.311843946110706,
+        "P50": 19.518148932501695,
+        "P90": 70.77210305697477
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "purchase_price",
+      "outcome": "lv_net_cost_usd",
+      "rho": 0.7243494133034941
+    },
+    {
+      "assumption": "classic_weight",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.5529484819534848
+    },
+    {
+      "assumption": "lv_retention_classic",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.26985102302251024
+    },
+    {
+      "assumption": "lv_retention_trendy",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.15530354917703548
+    },
+    {
+      "assumption": "lv_craft",
+      "outcome": "lv_net_cost_usd",
+      "rho": 0.01926640808466408
+    },
+    {
+      "assumption": "lv_longevity_trendy",
+      "outcome": "lv_net_cost_usd",
+      "rho": 0.016677805546778054
+    },
+    {
+      "assumption": "gucci_craft",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.014738811339388114
+    },
+    {
+      "assumption": "gucci_longevity_trendy",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.007591604079916041
+    },
+    {
+      "assumption": "lv_prestige_mult",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.0074123233701232335
+    },
+    {
+      "assumption": "gucci_retention_trendy",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.0051900930399009304
+    },
+    {
+      "assumption": "gucci_prestige_mult",
+      "outcome": "lv_net_cost_usd",
+      "rho": 0.005119753095197532
+    },
+    {
+      "assumption": "gucci_longevity_classic",
+      "outcome": "lv_net_cost_usd",
+      "rho": 0.002784886587848866
+    },
+    {
+      "assumption": "lv_longevity_classic",
+      "outcome": "lv_net_cost_usd",
+      "rho": -0.002336842451368425
+    },
+    {
+      "assumption": "gucci_retention_classic",
+      "outcome": "lv_net_cost_usd",
+      "rho": 0.0021283020692830206
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "gucci_net_cost_usd",
+      "rho": 0.874014484468145
+    },
+    {
+      "assumption": "classic_weight",
+      "outcome": "gucci_net_cost_usd",
+      "rho": -0.32957341380773414
+    },
+    {
+      "assumption": "gucci_retention_classic",
+      "outcome": "gucci_net_cost_usd",
+      "rho": -0.22184153449041533
+    },
+    {
+      "assumption": "gucci_retention_trendy",
+      "outcome": "gucci_net_cost_usd",
+      "rho": -0.20341798373417985
+    },
+    {
+      "assumption": "lv_retention_trendy",
+      "outcome": "gucci_net_cost_usd",
+      "rho": 0.03517567463175675
+    },
+    {
+      "assumption": "lv_craft",
+      "outcome": "gucci_net_cost_usd",
+      "rho": 0.01940721392607214
+    },
+    {
+      "assumption": "gucci_craft",
+      "outcome": "gucci_net_cost_usd",
+      "rho": -0.017902026215020263
+    },
+    {
+      "assumption": "lv_longevity_trendy",
+      "outcome": "gucci_net_cost_usd",
+      "rho": 0.01714960314349603
+    },
+    {
+      "assumption": "gucci_longevity_classic",
+      "outcome": "gucci_net_cost_usd",
+      "rho": 0.00711514509515145
+    },
+    {
+      "assumption": "gucci_longevity_trendy",
+      "outcome": "gucci_net_cost_usd",
+      "rho": -0.006970439421704395
+    },
+    {
+      "assumption": "lv_longevity_classic",
+      "outcome": "gucci_net_cost_usd",
+      "rho": 0.006524868317248683
+    },
+    {
+      "assumption": "lv_retention_classic",
+      "outcome": "gucci_net_cost_usd",
+      "rho": -0.003167567155675671
+    },
+    {
+      "assumption": "lv_prestige_mult",
+      "outcome": "gucci_net_cost_usd",
+      "rho": -0.0023328667313286676
+    },
+    {
+      "assumption": "gucci_prestige_mult",
+      "outcome": "gucci_net_cost_usd",
+      "rho": 0.000400984600009846
+    },
+    {
+      "assumption": "classic_weight",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.7806966425109665
+    },
+    {
+      "assumption": "lv_longevity_classic",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.15891978200919782
+    },
+    {
+      "assumption": "lv_longevity_trendy",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.1562776883187769
+    },
+    {
+      "assumption": "lv_retention_classic",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.14143066606630667
+    },
+    {
+      "assumption": "lv_retention_trendy",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.11295972247359723
+    },
+    {
+      "assumption": "lv_craft",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.10358647010786469
+    },
+    {
+      "assumption": "gucci_prestige_mult",
+      "outcome": "lv_satisfaction_score",
+      "rho": -0.013630729792307296
+    },
+    {
+      "assumption": "gucci_retention_classic",
+      "outcome": "lv_satisfaction_score",
+      "rho": -0.011351134793511346
+    },
+    {
+      "assumption": "gucci_longevity_classic",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.011228335588283355
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.00825387399453874
+    },
+    {
+      "assumption": "gucci_longevity_trendy",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.005431238118312381
+    },
+    {
+      "assumption": "gucci_retention_trendy",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.004387433311874333
+    },
+    {
+      "assumption": "gucci_craft",
+      "outcome": "lv_satisfaction_score",
+      "rho": 0.0023480544834805447
+    },
+    {
+      "assumption": "lv_prestige_mult",
+      "outcome": "lv_satisfaction_score",
+      "rho": -0.0018169359541693594
+    },
+    {
+      "assumption": "classic_weight",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.334948101745481
+    },
+    {
+      "assumption": "gucci_longevity_classic",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.0952970806969708
+    },
+    {
+      "assumption": "gucci_longevity_trendy",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.09161855648818557
+    },
+    {
+      "assumption": "gucci_craft",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.08039193003591931
+    },
+    {
+      "assumption": "gucci_retention_classic",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.07879649362396493
+    },
+    {
+      "assumption": "gucci_retention_trendy",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.06779496977394969
+    },
+    {
+      "assumption": "gucci_prestige_mult",
+      "outcome": "gucci_satisfaction_score",
+      "rho": -0.0172738402007384
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.011650036268500363
+    },
+    {
+      "assumption": "lv_longevity_classic",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.007504876107048762
+    },
+    {
+      "assumption": "lv_longevity_trendy",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.005741359377413594
+    },
+    {
+      "assumption": "lv_prestige_mult",
+      "outcome": "gucci_satisfaction_score",
+      "rho": 0.005738419761384197
+    },
+    {
+      "assumption": "lv_retention_trendy",
+      "outcome": "gucci_satisfaction_score",
+      "rho": -0.003417874630178746
+    },
+    {
+      "assumption": "lv_retention_classic",
+      "outcome": "gucci_satisfaction_score",
+      "rho": -0.0024279800162798
+    },
+    {
+      "assumption": "lv_craft",
+      "outcome": "gucci_satisfaction_score",
+      "rho": -0.000495109696951097
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.4299053158110532
+    },
+    {
+      "assumption": "gucci_retention_trendy",
+      "outcome": "cost_advantage_lv",
+      "rho": -0.3969055877970559
+    },
+    {
+      "assumption": "gucci_retention_classic",
+      "outcome": "cost_advantage_lv",
+      "rho": -0.3953091191450912
+    },
+    {
+      "assumption": "lv_retention_classic",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.3794418608424186
+    },
+    {
+      "assumption": "lv_retention_trendy",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.33606826604468265
+    },
+    {
+      "assumption": "classic_weight",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.20751039566310395
+    },
+    {
+      "assumption": "lv_longevity_classic",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.015382387437823873
+    },
+    {
+      "assumption": "gucci_longevity_classic",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.010568727657687276
+    },
+    {
+      "assumption": "lv_craft",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.009415166182151661
+    },
+    {
+      "assumption": "gucci_craft",
+      "outcome": "cost_advantage_lv",
+      "rho": -0.006063767460637674
+    },
+    {
+      "assumption": "gucci_prestige_mult",
+      "outcome": "cost_advantage_lv",
+      "rho": -0.004764537683645377
+    },
+    {
+      "assumption": "lv_longevity_trendy",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.004472982824729828
+    },
+    {
+      "assumption": "lv_prestige_mult",
+      "outcome": "cost_advantage_lv",
+      "rho": 0.0032214219922142204
+    },
+    {
+      "assumption": "gucci_longevity_trendy",
+      "outcome": "cost_advantage_lv",
+      "rho": -0.0013110963131109632
+    },
+    {
+      "assumption": "gucci_longevity_trendy",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": -0.09814160040941601
+    },
+    {
+      "assumption": "gucci_longevity_classic",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": -0.09181198546211986
+    },
+    {
+      "assumption": "gucci_craft",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": -0.08332457172524571
+    },
+    {
+      "assumption": "gucci_retention_classic",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": -0.08237953569179536
+    },
+    {
+      "assumption": "lv_retention_classic",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": 0.07665945419859455
+    },
+    {
+      "assumption": "lv_longevity_classic",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": 0.07574189594541897
+    },
+    {
+      "assumption": "lv_longevity_trendy",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": 0.07103843265838432
+    },
+    {
+      "assumption": "gucci_retention_trendy",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": -0.06750820440308203
+    },
+    {
+      "assumption": "lv_retention_trendy",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": 0.057923115423231156
+    },
+    {
+      "assumption": "lv_craft",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": 0.05620719755807198
+    },
+    {
+      "assumption": "classic_weight",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": 0.04215562263755623
+    },
+    {
+      "assumption": "gucci_prestige_mult",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": 0.012502948457029485
+    },
+    {
+      "assumption": "purchase_price",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": -0.005553724687537247
+    },
+    {
+      "assumption": "lv_prestige_mult",
+      "outcome": "satisfaction_advantage_lv",
+      "rho": -0.0014967566429675665
+    }
+  ],
+  "constraints": [
+    {
+      "name": "lv_net_cost_under_1500",
+      "severity": "warning",
+      "violation_rate": 0.0
+    },
+    {
+      "name": "gucci_net_cost_under_1500",
+      "severity": "warning",
+      "violation_rate": 0.0008000000000000229
+    },
+    {
+      "name": "lv_satisfaction_above_50",
+      "severity": "critical",
+      "violation_rate": 0.04349999999999998
+    },
+    {
+      "name": "gucci_satisfaction_above_50",
+      "severity": "critical",
+      "violation_rate": 0.587
+    },
+    {
+      "name": "lv_retention_above_40pct",
+      "severity": "warning",
+      "violation_rate": 0.018100000000000005
+    },
+    {
+      "name": "gucci_retention_above_30pct",
+      "severity": "warning",
+      "violation_rate": 0.07620000000000005
+    }
+  ]
+}

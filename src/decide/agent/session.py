@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime
+import re as _re
 import time
 from pathlib import Path
 
@@ -63,7 +64,13 @@ class _Logger:
     def subagent_prompt(self, label: str, prompt: str) -> None:
         self._append(f"\n[{self._t()}] → {label} prompt:\n{prompt}\n")
 
+    def stage(self, label: str) -> None:
+        self._append(f"\n{'─' * 60}")
+        self._append(f"  STAGE: {label}")
+        self._append(f"{'─' * 60}\n")
+
     def subagent_result(self, label: str, result: str) -> None:
+        result = _clean_subagent_result(result)
         self._append(f"\n[{self._t()}] ← {label} result:\n{result}\n")
 
     def thinking(self, text: str) -> None:
@@ -248,19 +255,64 @@ async def _receive_batch(
 
 # ── Message printing ───────────────────────────────────────────────────────────
 
+_METADATA_PATTERNS = _re.compile(
+    r"agentId:[^\n]*\n?"
+    r"|<usage>[^<]*</usage>\n?"
+    r"|<system-reminder>.*?</system-reminder>\n?",
+    _re.DOTALL,
+)
+
+_MAX_RESULT_CHARS = 4_000  # truncate large raw content beyond this
+
+
+def _clean_subagent_result(text: str) -> str:
+    """Strip SDK metadata noise and truncate excessively long content."""
+    text = _METADATA_PATTERNS.sub("", text).strip()
+    if len(text) > _MAX_RESULT_CHARS:
+        kept = text[:_MAX_RESULT_CHARS]
+        dropped = len(text) - _MAX_RESULT_CHARS
+        text = f"{kept}\n[... {dropped} chars truncated ...]"
+    return text
+
+
 def _log_user_message(message: UserMessage, logger: _Logger) -> None:
     """Extract and log subagent results from a UserMessage."""
+    import json as _json
+
     content = message.content
     if isinstance(content, str):
         if content.strip():
             logger.subagent_result("subagent", content.strip())
         return
+
     for block in content:
-        if isinstance(block, ToolResultBlock) and block.content:
-            raw = block.content
-            text = raw if isinstance(raw, str) else str(raw)
-            if text.strip():
-                logger.subagent_result("subagent", text.strip())
+        if not isinstance(block, ToolResultBlock):
+            continue
+        raw = block.content
+        if raw is None:
+            continue
+        if isinstance(raw, str):
+            text = raw
+        elif isinstance(raw, list):
+            # list[dict] — each dict typically has {"type": "text", "text": "..."}
+            parts: list[str] = []
+            for item in raw:
+                if isinstance(item, dict):
+                    if item.get("type") == "text":
+                        parts.append(item.get("text", ""))
+                    else:
+                        parts.append(_json.dumps(item, default=str))
+                else:
+                    parts.append(str(item))
+            text = "\n".join(parts)
+        else:
+            text = str(raw)
+
+        if text.strip():
+            logger.subagent_result("subagent", text.strip())
+        else:
+            # Nothing extracted -- log raw so we can see what arrived
+            logger.subagent_result("subagent", f"[empty or unrecognised content]\n{_json.dumps({'is_error': block.is_error, 'raw_type': type(raw).__name__, 'raw': str(raw)[:500]}, default=str)}")
 
 
 def _print_message(message: object, logger: _Logger | None) -> None:
@@ -307,10 +359,16 @@ def _print_tool_use(block: ToolUseBlock, logger: _Logger | None) -> None:
         label = _SUBAGENT_LABELS.get(subagent, desc or subagent or "subagent")
         console.print(f"  [dim]agent:[/dim] [magenta]{label}[/magenta]")
         if logger:
+            logger.stage(label)
             logger.tool("agent", label)
+            # Log everything the orchestrator passed to the subagent
             prompt = inp.get("prompt", "")
             if prompt:
                 logger.subagent_prompt(label, prompt)
+            else:
+                # Log all input fields so we can see what was actually passed
+                import json as _json
+                logger.subagent_prompt(label, f"[raw input]\n{_json.dumps(inp, indent=2, default=str)}")
     elif name == "Bash":
         cmd = inp.get("command", "")
         display = cmd if len(cmd) <= 80 else cmd[:77] + "..."

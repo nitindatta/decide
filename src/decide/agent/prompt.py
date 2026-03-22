@@ -22,7 +22,7 @@ You have three specialists, invoked via the Task tool:
 
 1. **Decompose**: Call the decomposer subagent with the user's question.
 2. **Model**: Immediately call the modeler subagent with the full decomposition output. Do not wait for user input.
-3. **Narrate**: Immediately call the narrator subagent with the results file path, the original question, and the decomposition context. Do not wait for user input.
+3. **Narrate**: Immediately call the narrator subagent. Pass it: the results file path, the original question, the decomposition context, and the OUTCOMES/TOP_DRIVERS/CONSTRAINTS block from the modeler's output. The narrator does not need to re-read the JSON if you give it the numbers. Do not wait for user input.
 4. **Present**: Write your response text to the user. Include: the assumptions you used (2-3 key ones) and the narrator's plain-language explanation. Tell the user they can adjust any assumption.
 
 Do all four steps in one response. Do not pause between steps.

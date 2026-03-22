@@ -1,0 +1,27 @@
+{
+  "n_iterations": 10000,
+  "p_survive_12m": 0.7434,
+  "p_survive_36m": 0.7354,
+  "p_match_salary_within_18m": 0.9751,
+  "p_match_salary_within_36m": 0.9875,
+  "p_quit_recommended": 0.6049,
+  "median_months_to_match_salary": 9.0,
+  "year1_net_income_p10": 20347.49,
+  "year1_net_income_p50": 62219.54,
+  "year1_net_income_p90": 142385.86,
+  "year3_net_income_p10": 57941.99,
+  "year3_net_income_p50": 97014.51,
+  "year3_net_income_p90": 157397.81,
+  "cash_at_12m_p10": 2395.44,
+  "cash_at_12m_p50": 35402.17,
+  "cash_at_12m_p90": 115385.86,
+  "salary_equiv_annual": 67200.0,
+  "starting_runway_months": 6,
+  "assumptions": {
+    "monthly_burn": 4500.0,
+    "starting_cash": 27000.0,
+    "benefits_delta_monthly": 1000.0,
+    "overhead_monthly": 417.0,
+    "tax_premium": 0.06
+  }
+}
