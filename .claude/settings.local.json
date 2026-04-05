@@ -33,7 +33,11 @@
       "Bash(arp -a 2>/dev/null || ip neigh show 2>/dev/null)",
       "Bash(powershell.exe:*)",
       "Bash(/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe:*)",
-      "WebFetch(domain:maclookup.app)"
+      "WebFetch(domain:maclookup.app)",
+      "WebFetch(domain:community.home-assistant.io)",
+      "WebFetch(domain:developer.tuya.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(tail:*)"
     ]
   }
 }

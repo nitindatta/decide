@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "decision_name": "Career AI Transition: Quit Now vs Upskill vs Hybrid",
+    "n": 10000,
+    "seed": 42
+  },
+  "outcomes": [
+    {
+      "name": "earnings_A",
+      "mean": 680316.2783117775,
+      "std": 217456.84150639802,
+      "min": 325859.4855176019,
+      "max": 1091807.9489301636,
+      "quantiles": {
+        "P10": 374559.483916742,
+        "P50": 767421.2332109273,
+        "P90": 911458.8357462846
+      }
+    },
+    {
+      "name": "earnings_B",
+      "mean": 697653.1051279951,
+      "std": 167581.02945631073,
+      "min": 468364.38606046163,
+      "max": 1072632.5174750884,
+      "quantiles": {
+        "P10": 476733.4891325208,
+        "P50": 756719.0437090405,
+        "P90": 886828.2059011757
+      }
+    },
+    {
+      "name": "earnings_C",
+      "mean": 695435.744650081,
+      "std": 192711.65920201023,
+      "min": 354847.05598629045,
+      "max": 1062516.773616612,
+      "quantiles": {
+        "P10": 394232.27057750727,
+        "P50": 764028.7485018077,
+        "P90": 893042.3921271451
+      }
+    },
+    {
+      "name": "A_minus_B",
+      "mean": -17336.826816217555,
+      "std": 267457.41479208047,
+      "min": -698301.6347476203,
+      "max": 603542.8494927961,
+      "quantiles": {
+        "P10": -431473.97979261744,
+        "P50": 1098.6011884910404,
+        "P90": 356996.99459382315
+      }
+    },
+    {
+      "name": "C_minus_B",
+      "mean": -2217.360477913962,
+      "std": 246303.2353278078,
+      "min": -653956.0412834494,
+      "max": 565986.6809872353,
+      "quantiles": {
+        "P10": -394472.6221474541,
+        "P50": -9245.777221618919,
+        "P90": 342565.813236959
+      }
+    },
+    {
+      "name": "A_minus_C",
+      "mean": -15119.466338303595,
+      "std": 277325.4029556154,
+      "min": -688185.8908891439,
+      "max": 696055.5021752235,
+      "quantiles": {
+        "P10": -431442.143327172,
+        "P50": 7461.891468601651,
+        "P90": 408019.0778824047
+      }
+    },
+    {
+      "name": "savings_ruin_A",
+      "mean": 0.013,
+      "std": 0.11327400407860579,
+      "min": 0.0,
+      "max": 1.0,
+      "quantiles": {
+        "P10": 0.0,
+        "P50": 0.0,
+        "P90": 0.0
+      }
+    },
+    {
+      "name": "savings_ruin_C",
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "quantiles": {
+        "P10": 0.0,
+        "P50": 0.0,
+        "P90": 0.0
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "earnings_A",
+      "rho": -0.6288369922083699
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "earnings_A",
+      "rho": 0.3136282562562826
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "earnings_A",
+      "rho": 0.30896577648565776
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "earnings_A",
+      "rho": -0.13433808667138086
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "earnings_A",
+      "rho": -0.11952537855125378
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "earnings_A",
+      "rho": 0.06883814654838147
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "earnings_A",
+      "rho": 0.05253063734130638
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "earnings_A",
+      "rho": 0.023793462501934627
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "earnings_A",
+      "rho": 0.016670650606706507
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "earnings_A",
+      "rho": 0.014203476754034768
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "earnings_A",
+      "rho": -0.012907275705072758
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "earnings_A",
+      "rho": -0.006491527876915279
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "earnings_A",
+      "rho": -0.005609777888097779
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "earnings_A",
+      "rho": -0.0017059049690590496
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "earnings_B",
+      "rho": -0.6870230930102309
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "earnings_B",
+      "rho": 0.29687844864478447
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "earnings_B",
+      "rho": 0.25883767528437673
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "earnings_B",
+      "rho": 0.12541846627818468
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "earnings_B",
+      "rho": -0.10635225467552255
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "earnings_B",
+      "rho": -0.05011263735312638
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "earnings_B",
+      "rho": 0.019518312639183126
+    },
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "earnings_B",
+      "rho": 0.011507445847074459
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "earnings_B",
+      "rho": -0.0037813628058136284
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "earnings_B",
+      "rho": -0.0032773249767732494
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "earnings_B",
+      "rho": 0.002485790064857901
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "earnings_B",
+      "rho": -0.0011646703676467037
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "earnings_B",
+      "rho": -0.0003015562590155626
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "earnings_B",
+      "rho": -0.00013189720931897208
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "earnings_C",
+      "rho": -0.5978667753026676
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "earnings_C",
+      "rho": 0.36996397602363973
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "earnings_C",
+      "rho": 0.3368111576481116
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "earnings_C",
+      "rho": -0.10036513153965132
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "earnings_C",
+      "rho": -0.0864535083965351
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "earnings_C",
+      "rho": 0.07052703562527037
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "earnings_C",
+      "rho": 0.039613063416130634
+    },
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "earnings_C",
+      "rho": -0.017252603128526032
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "earnings_C",
+      "rho": 0.0165246797972468
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "earnings_C",
+      "rho": 0.0129482399614824
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "earnings_C",
+      "rho": -0.009582149723821497
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "earnings_C",
+      "rho": -0.009564005831640058
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "earnings_C",
+      "rho": 0.0016168724201687241
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "earnings_C",
+      "rho": 0.0006671856066718561
+    },
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "A_minus_B",
+      "rho": -0.6404072820920729
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "A_minus_B",
+      "rho": 0.39352687586326873
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "A_minus_B",
+      "rho": 0.14294136844941369
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "A_minus_B",
+      "rho": -0.12146806907068068
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "A_minus_B",
+      "rho": -0.10931814642118147
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "A_minus_B",
+      "rho": 0.08064291783842918
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "A_minus_B",
+      "rho": 0.043624419004244186
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "A_minus_B",
+      "rho": 0.04305902167059022
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "A_minus_B",
+      "rho": -0.009591691151916912
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "A_minus_B",
+      "rho": 0.007862366874623668
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "A_minus_B",
+      "rho": -0.007306256629062566
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "A_minus_B",
+      "rho": 0.006045508632455086
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "A_minus_B",
+      "rho": -0.005846059942460601
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "A_minus_B",
+      "rho": -0.000525941393259414
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "C_minus_B",
+      "rho": -0.5979038573550385
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "C_minus_B",
+      "rho": 0.41471983635119836
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "C_minus_B",
+      "rho": 0.16161337433613374
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "C_minus_B",
+      "rho": -0.11236988686369888
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "C_minus_B",
+      "rho": -0.10563572610035725
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "C_minus_B",
+      "rho": 0.07118150073981501
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "C_minus_B",
+      "rho": 0.05879060191190602
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "C_minus_B",
+      "rho": 0.05359923417199234
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "C_minus_B",
+      "rho": 0.02756611927166119
+    },
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "C_minus_B",
+      "rho": -0.024690139398901398
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "C_minus_B",
+      "rho": 0.010226960238269602
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "C_minus_B",
+      "rho": -0.009301293693012937
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "C_minus_B",
+      "rho": -0.009107606227076062
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "C_minus_B",
+      "rho": -0.008653779362537792
+    },
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "A_minus_C",
+      "rho": -0.605063626053092
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "A_minus_C",
+      "rho": 0.3597561608999397
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "A_minus_C",
+      "rho": -0.1701379933026924
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "A_minus_C",
+      "rho": -0.16326395376933328
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "A_minus_C",
+      "rho": 0.14319930255488098
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "A_minus_C",
+      "rho": 0.1355914830841181
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "A_minus_C",
+      "rho": 0.048583239790204895
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "A_minus_C",
+      "rho": -0.01570249370043816
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "A_minus_C",
+      "rho": 0.01464563217377443
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "A_minus_C",
+      "rho": -0.011403181195058098
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "A_minus_C",
+      "rho": 0.011275610729770912
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "A_minus_C",
+      "rho": 0.007983307028551568
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "A_minus_C",
+      "rho": 0.004664280617062592
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "A_minus_C",
+      "rho": -0.0001904899579220437
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "savings_ruin_A",
+      "rho": 0.18140584043673713
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "savings_ruin_A",
+      "rho": 0.17642593075297547
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "savings_ruin_A",
+      "rho": -0.013666616547385381
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "savings_ruin_A",
+      "rho": -0.012624701029541123
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "savings_ruin_A",
+      "rho": 0.010115785588274825
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "savings_ruin_A",
+      "rho": -0.00950140100496132
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "savings_ruin_A",
+      "rho": -0.008163149667689095
+    },
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "savings_ruin_A",
+      "rho": -0.00780779133727083
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "savings_ruin_A",
+      "rho": 0.007004412392340727
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "savings_ruin_A",
+      "rho": 0.006197669470100296
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "savings_ruin_A",
+      "rho": -0.005424260504844022
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "savings_ruin_A",
+      "rho": 0.0034358440983211697
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "savings_ruin_A",
+      "rho": 0.003079874135664664
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "savings_ruin_A",
+      "rho": -0.000503984964310929
+    },
+    {
+      "assumption": "starting_salary",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "ai_raise_rate",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "fallback_salary",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "current_raise_rate",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "burn_rate",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "time_to_ready_A",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "search_duration_A",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "bernoulli_A",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "time_to_ready_B",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "search_duration_B",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "bernoulli_B",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "time_to_ready_C",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "search_duration_C",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    },
+    {
+      "assumption": "bernoulli_C",
+      "outcome": "savings_ruin_C",
+      "rho": 0.0
+    }
+  ],
+  "constraints": [
+    {
+      "name": "path_A_solvent",
+      "severity": "warning",
+      "violation_rate": 0.013000000000000012
+    },
+    {
+      "name": "path_C_solvent",
+      "severity": "warning",
+      "violation_rate": 0.0
+    },
+    {
+      "name": "A_beats_B_median",
+      "severity": "warning",
+      "violation_rate": 0.493
+    },
+    {
+      "name": "C_beats_B_median",
+      "severity": "warning",
+      "violation_rate": 0.5628
+    }
+  ]
+}
